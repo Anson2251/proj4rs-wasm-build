@@ -1,0 +1,32 @@
+{
+  "name": "proj4rs",
+  "type": "module",
+  "collaborators": [
+    "David Marteau <dmarteau@3liz.com>"
+  ],
+  "description": "Rust adaptation of Proj4",
+  "version": "0.1.8",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3liz/proj4rs/"
+  },
+  "files": [
+    "proj4rs_bg.wasm",
+    "proj4rs.js",
+    "proj4rs.d.ts"
+  ],
+  "main": "proj4rs.js",
+  "homepage": "https://github.com/3liz/proj4rs/",
+  "types": "proj4rs.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ],
+  "keywords": [
+    "gis",
+    "proj",
+    "projection",
+    "geography",
+    "geospatial"
+  ]
+}
